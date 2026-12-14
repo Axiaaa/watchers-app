@@ -23,6 +23,10 @@ The project is open source and contributions are welcome: new features, bug fixe
 
 - [Docker](https://docs.docker.com/get-docker/) installed and running on your machine.
 
+### 42 Application setup
+
+Create an application on 42's intra. Configure the `redirect uri` to the CALLBACK_URL environment variable.
+
 ### Environment configuration
 
 1. In the project root, copy `.env.sample` to `.env`:
