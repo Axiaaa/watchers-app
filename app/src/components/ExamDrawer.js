@@ -8,7 +8,7 @@ import ProfileCard from "./ProfileCard";
 import ExamSlot from "./ExamSlot";
 import { Button } from "./ui/button";
 import ConfirmDialog from "./ConfirmDialog";
-import CalendarDialog from "./Calendar";
+import CalendarMenu from "./Calendar";
 import ExamsLogs from "./ExamsLogs";
 import { LuArchive, LuCalendar, LuPlus, LuTrash2, LuX } from "react-icons/lu";
 
@@ -173,11 +173,7 @@ export default function ExamDrawer({isAdmin, open, setOpen, exam}) {
 				</ConfirmDialog>
 			}
 			{
-				<CalendarDialog>
-					<Button>
-						<LuCalendar/>Add to calendar
-					</Button>
-				</CalendarDialog>
+				<CalendarMenu title="Add to Calendar"></CalendarMenu>
 			}
           <DrawerActionTrigger asChild>
             <Button variant="outline">Close</Button>
