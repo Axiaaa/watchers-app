@@ -173,9 +173,9 @@ export default function ExamDrawer({isAdmin, open, setOpen, exam}) {
 				</ConfirmDialog>
 			}
 			{
-				<CalendarMenu title="Add to Calendar"></CalendarMenu>
+				<CalendarMenu title="Add to Calendar" exam={exam}></CalendarMenu>
 			}
-          <DrawerActionTrigger asChild>
+          <DrawerActionTrigger asChild>	
             <Button variant="outline">Close</Button>
           </DrawerActionTrigger>
         </DrawerFooter>
